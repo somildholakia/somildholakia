@@ -1,39 +1,51 @@
-# Somil Dholakia
+<h1 align="center">Hi, I’m Somil Dholakia 👋</h1>
 
-**Founder of Dyvona · Full-stack developer · B.Sc. Computer Science student**
+<p align="center"><strong>Founder of Dyvona · Full-stack developer · B.Sc. Computer Science student</strong></p>
 
-I build browser-based tools, real-time apps, and practical software for small businesses. I learn in public on LinkedIn, sharing what I built, where I got stuck, and what I changed.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=21&amp;duration=3200&amp;pause=1100&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Founder+of+Dyvona;Building+browser+tools+and+real-time+apps;Learning+in+public+as+I+build" alt="Founder of Dyvona. Building browser tools and real-time apps. Learning in public as I build." />
+</p>
 
-[Portfolio](https://somildholakia.vercel.app/) · [Dyvona](https://dyvona.in/) · [LinkedIn](https://linkedin.com/in/somilsomi/)
+<p align="center">
+  <a href="https://somildholakia.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&amp;logo=vercel&amp;logoColor=0B1120" alt="Personal portfolio" /></a>
+  <a href="https://dyvona.in/"><img src="https://img.shields.io/badge/Dyvona-7C3AED?style=for-the-badge&amp;logoColor=white" alt="Dyvona software studio" /></a>
+  <a href="https://linkedin.com/in/somilsomi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+</p>
 
-## Featured projects
+---
 
-### [CodeMeet](https://github.com/somildholakia/CodeMeet)
-A shared workspace for coding interviews and pair programming: video meetings, a synced code editor, code execution, and chat in one room. [Try CodeMeet](https://codemeet.dyvona.in/)
+## ⚡ About me
 
-### [Game Studio](https://github.com/somildholakia/game-studio)
-An experimental browser-native 3D game editor. Build levels with terrain, materials, and visual gameplay rules, then export a standalone playable game. [Active development branch](https://github.com/somildholakia/game-studio/tree/foundation/browser-editor)
+I build browser-based tools, real-time apps, and software for small businesses. I’m studying computer science at the University of Mumbai, and I previously interned in AI and ML at Coding Blocks School of Technology.
 
-### [Open Source Command Center](https://github.com/somildholakia/Open-Source-Command-Center)
-A Flutter dashboard for tracking GitHub activity, repositories, and contribution goals. It keeps previously loaded data available offline. In active development.
+On [LinkedIn](https://linkedin.com/in/somilsomi/), I share what I’m building, the problems I run into, and the decisions that shape each project.
 
-### [GridSplit Studio](https://github.com/somildholakia/GridSplit)
-A local-first video pre-production workspace for breaking scripts into scenes, splitting storyboard grids into individual images, and exporting assets in batches.
+## 🚀 Featured projects
 
-### [Dyvona](https://github.com/somildholakia/dyvona-website)
-My independent software studio. The site brings together interactive demos for ecommerce, CRM, education, booking, and other business workflows. [Explore the showcase](https://dyvona.in/#work)
+| Project | What it does | Explore |
+| :--- | :--- | :--- |
+| **CodeMeet** | Pair programming and coding interviews in one room: video, a synced editor, code execution, and chat. | [Live app](https://codemeet.dyvona.in/) · [Source](https://github.com/somildholakia/CodeMeet) |
+| **Game Studio** | An experimental browser-native 3D editor with terrain, materials, visual gameplay rules, and standalone game export. | [Repository](https://github.com/somildholakia/game-studio) · [Active branch](https://github.com/somildholakia/game-studio/tree/foundation/browser-editor) |
+| **Open Source Command Center** | A Flutter dashboard for GitHub activity, repositories, and contribution goals, with offline access to previously loaded data. In active development. | [Repository](https://github.com/somildholakia/Open-Source-Command-Center) |
+| **GridSplit Studio** | A local-first video workspace that breaks scripts into scenes, splits storyboard grids into separate images, and exports assets in batches. | [Repository](https://github.com/somildholakia/GridSplit) |
+| **Dyvona** | My independent software studio, with interactive demos for ecommerce, CRM, education, booking, and other business workflows. | [Showcase](https://dyvona.in/#work) · [Source](https://github.com/somildholakia/dyvona-website) |
+| **WanderSite** | A full-stack stay-discovery demo with listings, search, saved stays, and itinerary planning. | [Live demo](https://practice-project-p5ge.onrender.com/listings) · [Source](https://github.com/somildholakia/Mini-airbnb) |
 
-### [WanderSite](https://github.com/somildholakia/Mini-airbnb)
-A full-stack stay-discovery demo with property listings, search, saved stays, and itinerary planning. [Try WanderSite](https://practice-project-p5ge.onrender.com/listings)
+🎬 **Also building:** [Manhwa Flow](https://mahnwa-flow.onrender.com/), a studio for illustrated stories and narrated videos.
 
-I’m also building [Manhwa Flow](https://mahnwa-flow.onrender.com/), a studio for illustrated stories and narrated videos.
+## 🛠️ Tools I build with
 
-## What I work with
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,mongodb,flutter,dart,threejs,git,githubactions&amp;perline=6" alt="TypeScript, JavaScript, React, Node.js, Express, MongoDB, Flutter, Dart, Three.js, Git and GitHub Actions" />
+</p>
 
-TypeScript and JavaScript · React · Node.js and Express · MongoDB · Flutter and Dart · Three.js and WebGL · Git and GitHub Actions
+## 📈 Building in public
 
-## Background
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=somildholakia&amp;theme=tokyo-night&amp;hide_border=true" alt="Graph of Somil Dholakia’s public GitHub contribution activity" />
+</p>
 
-- B.Sc. Computer Science student at the University of Mumbai.
-- Former AI & ML intern at Coding Blocks School of Technology.
-- Open-source contributor and founder of Dyvona.
+<p align="center">
+  <a href="https://github.com/somildholakia?tab=repositories">Browse my repositories</a>
+  · <a href="https://linkedin.com/in/somilsomi/">Follow my learning journey</a>
+</p>
