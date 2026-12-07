@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 290" width="720" height="290" role="img" aria-labelledby="t d">
+<title id="t">Somil Dholakia’s GitHub contribution activity</title>
+<desc id="d">Snapshot of 1008 contributions shown on the public GitHub calendar from November 7 through December 6, 2026.</desc>
+<defs><linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7aa2f7" stop-opacity=".35"/><stop offset="1" stop-color="#7aa2f7" stop-opacity=".025"/></linearGradient></defs>
+<rect x="1" y="1" width="718" height="288" rx="18" fill="#1a1b26" stroke="#343951" stroke-width="2"/>
+<path d="M26 37h5l4-10 6 20 5-10h6" fill="none" stroke="#7dcfff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="system-ui, sans-serif">
+<text x="65" y="44" fill="#c0caf5" font-size="23" font-weight="700">GitHub activity</text>
+<text x="65" y="69" fill="#a9b1d6" font-size="17">Nov 7–Dec 6, 2026 · Snapshot</text>
+<text x="684" y="44" fill="#7dcfff" font-size="23" font-weight="700" text-anchor="end">1,008</text><text x="684" y="68" fill="#a9b1d6" font-size="17" text-anchor="end">contributions</text>
+<path d="M56 97H684 M56 165H684 M56 233H684" stroke="#343951" fill="none"/>
+<g fill="#a9b1d6" font-size="16" text-anchor="end"><text x="46" y="102">250</text><text x="46" y="170">125</text><text x="46" y="238">0</text></g>
+<polygon points="56,233 56,233 78,232 99,226 121,208 143,138 164,215 186,220 208,233 229,233 251,232 273,229 294,232 316,233 338,233 359,233 381,233 402,215 424,229 446,233 467,230 489,231 511,233 532,186 554,93 576,233 597,162 619,208 641,207 662,209 684,210 684,233" fill="url(#fill)"/>
+<polyline points="56,233 78,232 99,226 121,208 143,138 164,215 186,220 208,233 229,233 251,232 273,229 294,232 316,233 338,233 359,233 381,233 402,215 424,229 446,233 467,230 489,231 511,233 532,186 554,93 576,233 597,162 619,208 641,207 662,209 684,210" fill="none" stroke="#7aa2f7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="143" cy="138" r="4.5" fill="#7dcfff" stroke="#1a1b26" stroke-width="2"/><circle cx="554" cy="93" r="4.5" fill="#7dcfff" stroke="#1a1b26" stroke-width="2"/><circle cx="597" cy="162" r="4.5" fill="#7dcfff" stroke="#1a1b26" stroke-width="2"/><circle cx="684" cy="210" r="4.5" fill="#7dcfff" stroke="#1a1b26" stroke-width="2"/>
+<g fill="#a9b1d6" font-size="17"><text x="56" y="263">Nov 7</text><text x="208" y="263" text-anchor="middle">Nov 14</text><text x="359" y="263" text-anchor="middle">Nov 21</text><text x="511" y="263" text-anchor="middle">Nov 28</text><text x="684" y="263" text-anchor="end">Dec 6</text></g>
+</g></svg>
