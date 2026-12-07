@@ -1,192 +1,39 @@
-<!-- ======================= HEADER ======================= -->
+# Somil Dholakia
 
-<h1 align="center">Hi 👋, I'm <strong>Somil Dholakia</strong></h1>
+**Founder of Dyvona · Full-stack developer · B.Sc. Computer Science student**
 
-<p align="center">
-  <b>B.Sc. Computer Science Student • MERN Stack Developer • AI & ML Intern • Open Source Contributor</b>
-</p>
+I build browser-based tools, real-time apps, and practical software for small businesses. I learn in public on LinkedIn, sharing what I built, where I got stuck, and what I changed.
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=0E9EFF&center=true&vCenter=true&width=850&lines=MERN+Stack+Developer;AI+%26+ML+Intern+%40+CBSOT;Campus+Ambassador+%40+Cloud+Junction;Open+Source+Contributor;Building+Projects+%26+Learning+in+Public+%F0%9F%9A%80" />
-</p>
+[Portfolio](https://somildholakia.vercel.app/) · [Dyvona](https://dyvona.in/) · [LinkedIn](https://linkedin.com/in/somilsomi/)
 
-<p align="center">
-<a href="https://somildholakia.vercel.app"><img src="https://img.shields.io/badge/🌐 Portfolio-Visit-blue?style=for-the-badge"></a>
-<a href="https://linkedin.com/in/somilsomi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"></a>
-<a href="https://github.com/somildholakia"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"></a>
-</p>
+## Featured projects
 
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=somildholakia&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+### [CodeMeet](https://github.com/somildholakia/CodeMeet)
+A shared workspace for coding interviews and pair programming: video meetings, a synced code editor, code execution, and chat in one room. [Try CodeMeet](https://codemeet.dyvona.in/)
 
----
+### [Game Studio](https://github.com/somildholakia/game-studio)
+An experimental browser-native 3D game editor. Build levels with terrain, materials, and visual gameplay rules, then export a standalone playable game. [Active development branch](https://github.com/somildholakia/game-studio/tree/foundation/browser-editor)
 
-# 💫 About Me
+### [Open Source Command Center](https://github.com/somildholakia/Open-Source-Command-Center)
+A Flutter dashboard for tracking GitHub activity, repositories, and contribution goals. It keeps previously loaded data available offline. In active development.
 
-🎓 **B.Sc. Computer Science Student** (Mumbai University)
+### [GridSplit Studio](https://github.com/somildholakia/GridSplit)
+A local-first video pre-production workspace for breaking scripts into scenes, splitting storyboard grids into individual images, and exporting assets in batches.
 
-📈 **Academic Progress**
-- Semester 1: **8.45 CGPA**
-- Semester 2: **8.83 CGPA**
-- Semester 3: **9.18 CGPA**
-- Semester 4: **9.36 CGPA**
+### [Dyvona](https://github.com/somildholakia/dyvona-website)
+My independent software studio. The site brings together interactive demos for ecommerce, CRM, education, booking, and other business workflows. [Explore the showcase](https://dyvona.in/#work)
 
-💻 MERN Stack Developer passionate about building scalable web applications.
+### [WanderSite](https://github.com/somildholakia/Mini-airbnb)
+A full-stack stay-discovery demo with property listings, search, saved stays, and itinerary planning. [Try WanderSite](https://practice-project-p5ge.onrender.com/listings)
 
-🤖 Currently working as an **AI & ML Intern @ Coding Blocks School of Technology (CBSOT)**.
+I’m also building [Manhwa Flow](https://mahnwa-flow.onrender.com/), a studio for illustrated stories and narrated videos.
 
-☁️ **Campus Ambassador @ Cloud Junction**
+## What I work with
 
-🌍 Open Source Contributor:
-- GSSoC'26
-- NSOC'26
-- SSOC'26
+TypeScript and JavaScript · React · Node.js and Express · MongoDB · Flutter and Dart · Three.js and WebGL · Git and GitHub Actions
 
-🎯 McKinsey Forward'26 Participant
+## Background
 
-🚀 Consistently documenting my learning journey on LinkedIn while building real-world projects.
-
----
-
-# 🌐 Find Me Online
-
-🌍 Portfolio  
-https://somildholakia.vercel.app
-
-💼 LinkedIn  
-https://linkedin.com/in/somilsomi
-
-💻 GitHub  
-https://github.com/somildholakia
-
----
-
-# 🛠 Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react,nodejs,express,mongodb,cpp,git,github,vscode"/>
-
-</p>
-
----
-
-# 🚀 Featured Projects
-
-## 🌍 WanderSite
-
-🔗 Live:
-https://practice-project-p5ge.onrender.com/listings
-
-🔗 GitHub:
-https://github.com/somildholakia/wandersite
-
-**Highlights**
-
-- Full Stack MERN Travel Platform
-- Authentication & Authorization
-- Cloudinary Image Upload
-- REST APIs
-- MVC Architecture
-- Responsive UI
-
----
-
-## 🌦 Weather App
-
-🔗 Live:
-https://weather-app-react-2-f4qp.onrender.com/
-
-🔗 GitHub:
-https://github.com/somildholakia/weather-app
-
-- React
-- Weather API
-- Dynamic Forecast
-- Responsive Design
-
----
-
-## 📹 Web Conferencing App
-
-Currently building a Zoom-like conferencing platform using:
-
-- MERN Stack
-- WebRTC
-- Socket.io
-- Real-time Communication
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=somildholakia&show_icons=true&theme=tokyonight&count_private=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=somildholakia&layout=compact&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=somildholakia&theme=tokyonight"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=somildholakia&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🏆 Experience & Programs
-
-✅ AI & ML Intern — Coding Blocks School of Technology
-
-✅ Campus Ambassador — Cloud Junction
-
-✅ Open Source Contributor
-- GSSoC'26
-- NSOC'26
-- SSOC'26
-
-✅ McKinsey Forward Program '26
-
----
-
-# 🎯 Current Focus
-
-- 🚀 Advanced MERN Stack Development
-- 🧩 Data Structures & Algorithms
-- 🤖 Artificial Intelligence & Machine Learning
-- 🌍 Open Source Contributions
-- ☁️ Cloud Technologies
-- 📈 Building impactful real-world projects
-
----
-
-# 🤝 Let's Connect
-
-<p align="center">
-
-<a href="https://linkedin.com/in/somilsomi">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="https://github.com/somildholakia">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://somildholakia.vercel.app">
-<img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge"/>
-</a>
-
-</p>
-
----
-
-⭐ If you like my work, don't forget to star my repositories!
+- B.Sc. Computer Science student at the University of Mumbai.
+- Former AI & ML intern at Coding Blocks School of Technology.
+- Open-source contributor and founder of Dyvona.
