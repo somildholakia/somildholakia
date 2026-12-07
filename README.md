@@ -41,9 +41,9 @@ On [LinkedIn](https://linkedin.com/in/somilsomi/), I share what I’m building, 
 
 ## 📈 Building in public
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=somildholakia&amp;theme=tokyo-night&amp;hide_border=true" alt="Graph of Somil Dholakia’s public GitHub contribution activity" />
-</p>
+[![Somil Dholakia’s GitHub contribution activity, November 7 to December 6, 2026](assets/github-activity-nov-dec-2026.svg)](https://github.com/somildholakia#js-contribution-activity)
+
+[View the live contribution calendar on GitHub](https://github.com/somildholakia#js-contribution-activity)
 
 <p align="center">
   <a href="https://github.com/somildholakia?tab=repositories">Browse my repositories</a>
